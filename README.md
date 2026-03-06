@@ -27,3 +27,12 @@ Go to http://mysite.localhost:8000
 
 ## Developer mode
 Enable developer mode with: `bench set-config -g developer_mode true`
+
+
+## Trouble shooting
+If devenv complains about the binary cache add your user to the trusted
+users set.
+
+``` configuration.nix
+nix.settings.trusted-users = [ "youser" ]
+
